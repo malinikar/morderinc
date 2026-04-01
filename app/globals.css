@@ -1,26 +1,117 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --pink: #FF0080;
+  --blue: #1500FF;
+  --blue-glow: rgba(64, 64, 255, 0.6);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-grotesk);
+  --font-display: var(--font-ritual);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #000;
+  color: #fff;
+  font-family: var(--font-grotesk), "Space Grotesk", system-ui, sans-serif;
 }
+
+.basics-card {
+  background: linear-gradient(150deg, #0a0a2a 0%, #1a0a3a 50%, #0a0a0a 100%);
+  border: 1.5px solid rgba(64, 64, 255, 0.45);
+  border-radius: 20px;
+  min-height: 240px;
+}
+
+.step-card {
+  background: #111;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+}
+
+.game-card-meadows {
+  background: linear-gradient(150deg, #1a0a00 0%, #3a1500 50%, #0a0a0a 100%);
+  border: 1.5px solid rgba(255, 0, 128, 0.45);
+}
+
+.game-card-stratos {
+  background: linear-gradient(150deg, #0a0a2a 0%, #1a0a3a 50%, #0a0a0a 100%);
+  border: 1.5px solid rgba(64, 64, 255, 0.45);
+}
+
+.chelsea {
+  font-family: var(--font-chelsea);
+}
+
+.form-card {
+  background: #0d0d0d;
+  border: 1px solid rgba(21, 0, 255, 0.6);
+  border-radius: 24px;
+  box-shadow: 0 0 36px 8px rgba(21, 0, 255, 0.32), inset 0 0 30px 0px rgba(21, 0, 255, 0.05);
+}
+
+.form-input {
+  width: 100%;
+  background: #000;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 0.625rem 0.875rem;
+  font-size: 0.875rem;
+  color: #fff;
+}
+
+.form-input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: rgba(64, 64, 255, 0.8);
+}
+
+/* Carousel -- hide scrollbar on all browsers */
+.carousel-track {
+  -ms-overflow-style: none;  /* IE / Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.carousel-track::-webkit-scrollbar {
+  display: none;             /* Chrome / Safari / Opera */
+}
+
+/* Paper-stack image switcher — two pages with slight offset, swap on hover */
+.img-stack {
+  position: relative;
+  overflow: visible;
+}
+.img-stack .stack-back {
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.55);
+  z-index: 1;
+  transition: transform 0.38s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              z-index 0s linear 0.19s;
+}
+.img-stack .stack-front {
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.7);
+  transform: translate(0px, 0px);
+  z-index: 2;
+  transition: transform 0.38s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              z-index 0s linear 0.19s;
+}
+
+/* Left stack: back doc peeks to the upper-LEFT */
+.img-stack-left .stack-back  { transform: translate(-44px, -36px); }
+.img-stack-left:hover .stack-front { transform: translate(-44px, -36px); z-index: 1; }
+.img-stack-left:hover .stack-back  { transform: translate(0px, 0px);    z-index: 2; }
+
+/* Right stack: back doc peeks to the upper-RIGHT */
+.img-stack-right .stack-back  { transform: translate(44px, -36px); }
+.img-stack-right:hover .stack-front { transform: translate(44px, -36px); z-index: 1; }
+.img-stack-right:hover .stack-back  { transform: translate(0px, 0px);   z-index: 2; }
