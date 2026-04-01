@@ -1,6 +1,6 @@
-# Morder Inc – Immersive Team Mystery Website
+# Morder Inc – Immersive Murder Mystery Experiences Website
 
-Marketing site for Morder Inc’s in-person, social-deduction murder mystery experiences. The single-page flow mirrors the provided Figma prototype with cinematic hero, scenario highlights, process overview, pricing tiers, testimonials, FAQs, and a booking inquiry form.
+Marketing site for Morder Inc’s in-person, social-deduction murder mystery experiences. The single-page flow should mirror the provided Figma prototype with cinematic hero, scenario highlights, process overview, pricing tiers, testimonials, FAQs, and a booking inquiry form.
 
 ## Stack
 
@@ -11,9 +11,8 @@ Marketing site for Morder Inc’s in-person, social-deduction murder mystery exp
 
 ## Design References
 
-- Prototype: https://www.figma.com/proto/TOGZh2jMvn351F0IFyuK0G/Murder-Updated--Copy-
-- Component file: https://www.figma.com/design/TOGZh2jMvn351F0IFyuK0G/Murder-Updated--Copy-
-
+- Prototype: [Figma Prototype Link](https://www.figma.com/design/TOGZh2jMvn351F0IFyuK0G/Murder-Updated--Copy-?node-id=2011-765&t=4cBZJmLFGGUGhyvz-0)
+- Component file: [Figma Components Link](https://www.figma.com/proto/TOGZh2jMvn351F0IFyuK0G/Murder-Updated--Copy-?node-id=2-3&p=f&t=RDjT5NOsr6OqHmoJ-0&scaling=min-zoom&content-scaling=fixed&page-id=2%3A2&starting-point-node-id=2%3A3)
 ## Running Locally
 
 ```bash
@@ -31,7 +30,6 @@ npm run dev
 
 - `app/page.tsx` – All page sections + marketing data (stats, scenarios, packages, FAQs)
 - `app/globals.css` – Tailwind base import plus noir gradients, glass cards, helper classes
-- `.github/copilot-instructions.md` – Guidance for future Copilot sessions (stack, styling rules)
 
 ## Customization Tips
 
